@@ -58,3 +58,10 @@ Restart ComfyUI and refresh your browser tab. No additional Python packages are 
 - [`example_script.txt`](./example_script.txt) — Complete 3-segment example script in legacy `.txt` format for `H3SegmentParser` and legacy import.
 - [`prompt_guidelines.md`](./prompt_guidelines.md) — MiniMax H3 prompt architecture and reference syntax guide.
 - [`DEVELOPMENT_SPECIFICATION.md`](./DEVELOPMENT_SPECIFICATION.md) — Technical architecture specification.
+- [`LICENSE`](./LICENSE) — MIT License.
+
+---
+
+## License
+
+Released under the [MIT License](./LICENSE).
