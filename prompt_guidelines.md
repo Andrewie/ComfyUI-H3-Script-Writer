@@ -6,7 +6,7 @@ MiniMax H3 (`Hailuo 03`) uses a specialized **6-section production-brief prompt 
 
 In ComfyUI, your prompt must follow six named sections in exact order: `subject_definitions`, `summary`, `retention_analysis`, `detailed_description`, `overall_soundscape`, and `non_diegetic_music`.
 
-> **Note on angle brackets:** Inside your ComfyUI text prompt, reference tags use angle brackets (as shown inside the copy-paste code blocks below). The numbering (`Picture 1`, `Picture 2`, `Video 1`, `Audio 1`) must match the exact slot order wired into your ComfyUI `MiniMaxH3ReferenceToVideo` conditioning node.
+> **Note on angle brackets:** Inside your ComfyUI text prompt, reference tags use angle brackets (as shown inside the copy-paste code blocks below). When wiring directly into `MiniMaxH3ReferenceToVideo`, numbering (`Picture 1`, `Picture 2`, `Video 1`, `Audio 1`) must match the exact wired slot order; when authoring with `H3_ScriptWriter` (see [example_script.md](./example_script.md)), you can write semantic `<Alias>` tags instead and let the Script Writer compile them to `<Picture N>`, `<Video N>`, and `<Audio N>` automatically.
 
 ### Blank Copy-Paste Template
 
@@ -110,12 +110,12 @@ This cheat-sheet covers each of the six sections, ordered from top to bottom as 
 
 | Section | Length Target | Style | Core Job |
 | --- | --- | --- | --- |
-| **1. `subject_definitions**` | 1 sentence / asset | Clinical inventory | Bind media slots (`Picture 1`) to entities (`Subject 1`) |
-| **2. `summary**` | 1 sentence total | Sparse logline | Set task prefix and global relationship across all frames |
-| **3. `retention_analysis**` | 1 line / asset | Firewall rules | Declare what to keep and what to discard (`keyword - rule`) |
-| **4. `detailed_description**` | 60–70% of prompt | Observable action | Direct shots, camera vectors, physical motion, and `(S1)` speech |
-| **5. `overall_soundscape**` | 1–3 sentences | Tactile nouns | Specify `[material + surface]` foley and room tone |
-| **6. `non_diegetic_music**` | 1 sentence (or `None.`) | Technical cue | Specify score instrument, entry timestamp, and mix level |
+| **1. `subject_definitions`** | 1 sentence / asset | Clinical inventory | Bind media slots (`Picture 1`) to entities (`Subject 1`) |
+| **2. `summary`** | 1 sentence total | Sparse logline | Set task prefix and global relationship across all frames |
+| **3. `retention_analysis`** | 1 line / asset | Firewall rules | Declare what to keep and what to discard (`keyword - rule`) |
+| **4. `detailed_description`** | 60–70% of prompt | Observable action | Direct shots, camera vectors, physical motion, and `(S1)` speech |
+| **5. `overall_soundscape`** | 1–3 sentences | Tactile nouns | Specify `[material + surface]` foley and room tone |
+| **6. `non_diegetic_music`** | 1 sentence (or `None.`) | Technical cue | Specify score instrument, entry timestamp, and mix level |
 
 ---
 
