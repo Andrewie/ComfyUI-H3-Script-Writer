@@ -22,7 +22,7 @@ Designed around an interactive **Draft → Review → Accept & Save → Producti
 ## Key Features
 
 - **Semantic `<Alias>` Tag Compilation**: Write `<Jonathan_Portrait>` or `<Cabin_Foyer>` inside any of the 6 H3 prompt sections (`subject_definitions`, `summary`, `retention_analysis`, `detailed_description`, `overall_soundscape`, `non_diegetic_music`). Active assets resolve into contiguous hardware slots (`ref_image_1..9`, `ref_video_1..3`, `ref_audio_1..3`) and compile `<Alias>` tags into `<Picture 1..9>`, `<Video 1..3>`, and `<Audio 1..3>`.
-- **Live Tag Helper Pill Bar**: Shows active references and their resolved slot numbers in real time (`<Jonathan_Portrait> → Picture 1`). Click any pill to insert `<Alias>` (or `Shift+Click` to insert `<Picture N>`); warning pills highlight any `<Alias>` referenced in the prompt that is currently `OFF`.
+- **Live Tag Helper Pill Bar**: Shows active references and their resolved slot numbers in real time (`<Jonathan_Portrait> → Picture 1`). Click any pill to insert `<Alias>` (or `Shift+Click` to insert the resolved slot tag such as `<Picture N>`, `<Video N>`, or `<Audio N>`); warning pills highlight any `<Alias>` referenced in the prompt that is currently `OFF`.
 - **Two-Pass Deterministic Slot Packing**:
   - **Pass 1**: Explicit pinned overrides and defaults (`@1`..`@9` for images, `@1`..`@3` for video/audio).
   - **Pass 2**: Any collided `@N` pins, followed by Header `Auto` defaults, followed by Segment `ON (Auto)` overrides, packed sequentially into the lowest remaining open slots.

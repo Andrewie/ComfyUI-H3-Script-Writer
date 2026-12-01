@@ -80,7 +80,7 @@ The master controller that loads/saves the `.md` (or legacy `.txt`) script, mana
     4. `detailed_description`
     5. `overall_soundscape`
     6. `non_diegetic_music`
-  - Live Tag Helper Pill Bar: Displays clickable pills for active media slots (e.g., `<Jonathan_Portrait> → Picture 1`, `<Cabin_Foyer> → Picture 3`; Click inserts `<Alias>`, `Shift+Click` inserts `<Picture N>`), badges for active `LoRA` and `RefMod` weights, and `⚠ <Alias> is OFF` warning pills if the prompt references an inactive alias.
+  - Live Tag Helper Pill Bar: Displays clickable pills for active media slots (e.g., `<Jonathan_Portrait> → Picture 1`, `<Cabin_Foyer> → Picture 3`; Click inserts `<Alias>`, `Shift+Click` inserts the resolved slot tag such as `<Picture N>`, `<Video N>`, or `<Audio N>`), badges for active `LoRA` and `RefMod` weights, and `⚠ <Alias> is OFF` warning pills if the prompt references an inactive alias.
 - **Transport Action Buttons (Frontend JS):**
   1. `Load Script`: Loads/reloads the script from `GET /h3_writer/load_script` and populates the UI.
   2. `Generate Draft`: Sets `mode = "Draft"`, increments `run_nonce`, calls `app.queuePrompt(0, 1)`.
